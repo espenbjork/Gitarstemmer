@@ -1,0 +1,39 @@
+/* Gitarstemmer — Norsk bokmål */
+
+/* Knapper og meny */
+"Start" = "Start";
+"Stop" = "Stopp";
+"Open Gitarstemmer" = "Åpne Gitarstemmer";
+"Quit Gitarstemmer" = "Avslutt Gitarstemmer";
+"Play a string …" = "Spill en streng …";
+"Not running" = "Ikke i gang";
+
+/* Hovedvindu */
+"Pluck a single open string" = "Plukk én løs streng";
+"Target: %.2f Hz" = "Mål: %.2f Hz";
+"Allow microphone access in System Settings → Privacy & Security → Microphone, then restart." = "Gi mikrofontilgang i Systeminnstillinger → Personvern og sikkerhet → Mikrofon, og start på nytt.";
+
+/* Statuslinje */
+"Ready" = "Klar";
+"Play an open string…" = "Spill en løs streng…";
+"Stopped" = "Stoppet";
+"In tune ✓" = "I stem ✓";
+"Almost – tune up ▲" = "Nesten – stem opp ▲";
+"Too low – tune up ▲" = "For lav – stem opp ▲";
+"Almost – tune down ▼" = "Nesten – stem ned ▼";
+"Too high – tune down ▼" = "For høy – stem ned ▼";
+"Microphone access denied" = "Mikrofontilgang avslått";
+"Couldn't start: %@" = "Klarte ikke å starte: %@";
+"Switch failed: %@" = "Bytte feilet: %@";
+
+/* Stemminger */
+"Standard E" = "Standard E";
+"½ down – E♭" = "½ ned – E♭";
+"½ up – F" = "½ opp – F";
+"Drop D" = "Drop D";
+"Drop D ½ down – Drop D♭" = "Drop D ½ ned – Drop D♭";
+"Drop D ½ up – Drop D♯" = "Drop D ½ opp – Drop D♯";
+"1 down – D" = "1 ned – D";
+"Drop C" = "Drop C";
+"DADGAD" = "DADGAD";
+"Open G" = "Open G";

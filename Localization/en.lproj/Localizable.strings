@@ -1,0 +1,39 @@
+/* Gitarstemmer — English (development language) */
+
+/* Buttons & menu */
+"Start" = "Start";
+"Stop" = "Stop";
+"Open Gitarstemmer" = "Open Gitarstemmer";
+"Quit Gitarstemmer" = "Quit Gitarstemmer";
+"Play a string …" = "Play a string …";
+"Not running" = "Not running";
+
+/* Main window */
+"Pluck a single open string" = "Pluck a single open string";
+"Target: %.2f Hz" = "Target: %.2f Hz";
+"Allow microphone access in System Settings → Privacy & Security → Microphone, then restart." = "Allow microphone access in System Settings → Privacy & Security → Microphone, then restart.";
+
+/* Status line */
+"Ready" = "Ready";
+"Play an open string…" = "Play an open string…";
+"Stopped" = "Stopped";
+"In tune ✓" = "In tune ✓";
+"Almost – tune up ▲" = "Almost – tune up ▲";
+"Too low – tune up ▲" = "Too low – tune up ▲";
+"Almost – tune down ▼" = "Almost – tune down ▼";
+"Too high – tune down ▼" = "Too high – tune down ▼";
+"Microphone access denied" = "Microphone access denied";
+"Couldn't start: %@" = "Couldn't start: %@";
+"Switch failed: %@" = "Switch failed: %@";
+
+/* Tuning names */
+"Standard E" = "Standard E";
+"½ down – E♭" = "½ down – E♭";
+"½ up – F" = "½ up – F";
+"Drop D" = "Drop D";
+"Drop D ½ down – Drop D♭" = "Drop D ½ down – Drop D♭";
+"Drop D ½ up – Drop D♯" = "Drop D ½ up – Drop D♯";
+"1 down – D" = "1 down – D";
+"Drop C" = "Drop C";
+"DADGAD" = "DADGAD";
+"Open G" = "Open G";
